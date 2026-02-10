@@ -1,0 +1,7 @@
+const CONFIG = {
+CHANNEL_ACCESS_TOKEN:  "_1wyty7BC77q579pe8ADezSFZ+teRV6bR8bzmccpQww7k9Py6/tgcG8p/9Y5AeMSNLvPsoMLp3SSD66ubAagj/BwMt8EYmR+nNgbJXuzA3veryemOSHjuiShGqeS8wpZVzTdCZN2BTr98BT1bkxzoKAdB04t89/1O/w1cDnyilFU=_", // LINE Messaging API 的 Channel Access Token
+USER_ID:  "_Ufce17a74ae332726685911c4241af48c_", // 你的 LINE User ID (U開頭)
+TARGET_URL:  "https://tradead.tixplus.jp/wbc2026", // tixplus 售票網址
+CHECK_INTERVAL:  "*/5 * * * *", // cron 格式，每 5 分鐘檢查一次（可自行調整）
+NUMBER_OF_REMINDERS:  1, // 刊登數量提醒，預設 1，意即只要有刊登就會提醒
+}
